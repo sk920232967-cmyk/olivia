@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.claude
+.github
+__pycache__
+*.pyc
+frontend/AItrand.txt
+CLAUDE.md
+MEMORY.md
+README.md
